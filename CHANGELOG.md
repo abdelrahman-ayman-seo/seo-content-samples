@@ -1,7 +1,7 @@
 # Updates
 
 ## 2026-12-06
-- Added certificate: Semrush Academy, On-Page SEO with Semrush (exam passed, December 2026).
+- Added certificate: Semrush Academy, On-Page SEO and AI Search Essentials with Semrush (exam passed, December 2026).
 
 ## 2026-12-05
 - Added certificate: Semrush Academy, Keyword Research Essentials with Semrush (exam passed, December 2026).
