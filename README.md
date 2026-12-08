@@ -1,23 +1,23 @@
 # SEO Content Samples
 
-Practice pieces by Abdelrahman Ayman, SEO content writer (Arabic & English). They were written from practice briefs, not for clients. Full pieces are on the portfolio site: https://abdelrahman-seo.web.app/en/
+Practice pieces by Abdelrahman Ayman, SEO content writer (Arabic and English). They were written from practice briefs, not for clients. The full pieces are on the portfolio site: https://abdelrahman-seo.web.app/en/
 
-## 1. Emergency Fund: How Much to Save, Where to Keep It and When to Use It
+## Samples
 
-- Brief: explainer for a personal finance blog, for a reader with no savings who does not know where to begin.
-- Approach: turned a vague worry into a goal the reader can calculate from their own past bills, using one official guide as the source.
-- Target keyword: emergency fund
+| Sample | Target keyword | What it shows |
+| --- | --- | --- |
+| [Emergency Fund](samples/emergency-fund.md) | emergency fund | Explainer for a personal finance blog, written for a reader with no savings who does not know where to begin |
+| [Cart Abandonment](samples/cart-abandonment.md) | cart abandonment | Guide for an e-commerce software blog, written for store owners who see visitors add products and then leave |
+| [On-Page SEO Checklist](samples/on-page-seo-checklist.md) | on-page SEO checklist | Checklist for a marketing agency blog that a small business owner can use without technical help |
 
-## 2. Cart Abandonment: Why Shoppers Leave at Checkout and How to Win Them Back
+Each sample file has the brief, the approach and the target keyword.
 
-- Brief: guide for an e-commerce software blog, for store owners who see visitors add products and then leave.
-- Approach: built around one research source, separated reasons you cannot fix from reasons you can, and ended with a fix list in priority order.
-- Target keyword: cart abandonment
+## Certifications log
 
-## 3. On-Page SEO Checklist for Small Business Websites
+See [CHANGELOG.md](CHANGELOG.md) for certificates earned, with issuer and dates.
 
-- Brief: checklist for a marketing agency blog that a small business owner can use without technical help.
-- Approach: turned Google's long starter guide into a checklist in the order a site owner would work, and flagged what not to waste time on.
-- Target keyword: on-page SEO checklist
+## Contact
 
-Contact: abdelrahman.ayman.contact@gmail.com
+- Portfolio: https://abdelrahman-seo.web.app/en/
+- LinkedIn: https://www.linkedin.com/in/abdelrahman-ayman-seo
+- Email: abdelrahman.ayman.contact@gmail.com
