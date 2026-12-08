@@ -6,4 +6,4 @@
 
 **Approach:** Built around one research source, separated the reasons a store owner cannot fix from the ones they can, and ended with a fix list in priority order.
 
-**Full piece:** on the portfolio site, https://abdelrahman-seo.web.app/en/
+**Full piece:** on the portfolio site, https://abdelrahman-seo.web.app/
