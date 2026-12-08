@@ -1,6 +1,6 @@
 # SEO Content Samples
 
-Practice pieces by Abdelrahman Ayman, SEO content writer (Arabic and English). They were written from practice briefs, not for clients. The full pieces are on the portfolio site: https://abdelrahman-seo.web.app/en/
+Practice pieces by Abdelrahman Ayman, SEO content writer (Arabic and English). They were written from practice briefs, not for clients. The full pieces are on the portfolio site: https://abdelrahman-seo.web.app/
 
 ## Samples
 
@@ -18,6 +18,6 @@ See [CHANGELOG.md](CHANGELOG.md) for certificates earned, with issuer and dates.
 
 ## Contact
 
-- Portfolio: https://abdelrahman-seo.web.app/en/
+- Portfolio: https://abdelrahman-seo.web.app/
 - LinkedIn: https://www.linkedin.com/in/abdelrahman-ayman-seo
 - Email: abdelrahman.ayman.contact@gmail.com
