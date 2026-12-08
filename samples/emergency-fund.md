@@ -6,4 +6,4 @@
 
 **Approach:** Turned a vague worry into a goal the reader can calculate from their own past bills, using one official guide as the source.
 
-**Full piece:** on the portfolio site, https://abdelrahman-seo.web.app/en/
+**Full piece:** on the portfolio site, https://abdelrahman-seo.web.app/
