@@ -12,9 +12,9 @@ Practice pieces by Abdelrahman Ayman, SEO content writer (Arabic and English). T
 
 Each sample file has the brief, the approach and the target keyword.
 
-## Certifications log
+## Certificates
 
-See [CHANGELOG.md](CHANGELOG.md) for certificates earned, with issuer and dates.
+See [CERTIFICATES.md](CERTIFICATES.md) for the certificates earned.
 
 ## Contact
 
